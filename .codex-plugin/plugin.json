@@ -1,0 +1,41 @@
+{
+  "name": "editaplot",
+  "version": "0.1.0",
+  "description": "Turn local scientific tables into auditable, editable Origin/OriginPro figures (OPJU/PNG/PDF/TIF) on physical Windows 10/11 x64.",
+  "author": {
+    "name": "Liushunqi"
+  },
+  "homepage": "https://github.com/liushunqi8-hash/editaplot2026",
+  "license": "Apache-2.0",
+  "keywords": [
+    "editaplot",
+    "origin",
+    "originpro",
+    "scientific-plotting",
+    "xps",
+    "xrd",
+    "opju"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "EditaPlot · 艾迪图",
+    "shortDescription": "Drop in a table, get an editable Origin figure",
+    "longDescription": "Analyze local CSV/TXT/XLS/XLSX data, recommend publication-informed charts and palettes, freeze a reproducible plan, and automate a callable local Origin/OriginPro installation. Windows 10/11 x64 only; macOS/Linux/WSL/VMs unsupported.",
+    "developerName": "Liushunqi",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/liushunqi8-hash/editaplot2026",
+    "defaultPrompt": [
+      "用 EditaPlot 把这个 CSV 画成可编辑的 Origin 图",
+      "帮我选图型和配色，再生成 OPJU/PNG/PDF"
+    ],
+    "brandColor": "#2563EB",
+    "screenshots": [],
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}
